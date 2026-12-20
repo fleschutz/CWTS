@@ -13,7 +13,7 @@ Each test case compiled without a warning or error is a miss. And the winner is:
 4. **GCC 15.2.0** misses [32](results/gcc_15.2.0.txt)
 5. **Cppcheck 2.19.0** misses [33](results/cppcheck_2.19.0.txt)
 
-**Note:** The 📂[src](src/) subfolder contains the test cases and the test results are located in 📂[results](results/) (highest warning level has been enabled, also contains older/historic versions).
+**Note:** The 72 test cases are located in the 📂[src](src/) subfolder and all test results are stored in 📂[results](results/) (highest warning level has been enabled, also contains older/historic versions).
 
 🔧 Installation 
 ----------------
