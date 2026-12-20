@@ -63,7 +63,7 @@ As soon as there are no more warnings **turn warnings into errors** to enforce t
 
 📜 License & Copyright
 -----------------------
-This open source project is licensed under the MIT license. All trademarks are the property of their respective owners.
+*CWTS* is released under the MIT license. All trademarks are the property of their respective owners.
 
 
 
