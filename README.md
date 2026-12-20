@@ -1,5 +1,5 @@
-Test Suite for C++ Compiler Warnings 
-====================================
+Test Suite of C++ Compiler Warnings 
+===================================
 
 **Compiler warnings prevent software bugs BEFORE they occur. Sadly, most warnings are either undetected or disabled by default. This repository checks the warning coverage of popular C++ compilers against 72 test cases.**
 
