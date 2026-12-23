@@ -61,9 +61,9 @@ As soon as there are no more warnings **turn warnings into errors** to enforce t
 * Open an [Issue](https://github.com/fleschutz/CWTS/issues) if you encounter bugs or have feature ideas.
 * Create a [Pull Request](https://github.com/fleschutz/CWTS/pulls) if you'd like to improve something.
 
-📜 License & Copyright
------------------------
-*CWTS* is released under the MIT license. All trademarks are the property of their respective owners.
+📜 License
+-----------
+*CWTS* is Free and Open Source under the permissive [MIT license](https://github.com/fleschutz/CWTS/blob/main/LICENSE). All trademarks are the property of their respective owners.
 
 
 
